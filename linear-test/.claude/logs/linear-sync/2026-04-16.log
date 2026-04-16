@@ -1,0 +1,16 @@
+2026-04-16 14:23:45 | bootstrap | ok | get_team | query=CDS | 8ef5c287-9fce-49e7-af88-5cc287895797 claude-dev-sandbox
+2026-04-16 14:23:45 | bootstrap | ok | get_user | query=me | 393b680a-570b-40ce-8158-90b2bd7178dc saver7942
+2026-04-16 14:23:45 | bootstrap | ok | list_issue_statuses | team=CDS limit=100 | 7 states: Backlog, Todo, In Progress, In Review, Done, Canceled, Duplicate
+2026-04-16 14:23:45 | bootstrap | ok | list_issue_labels | team=CDS limit=100 | 16 required labels verified, 0 created
+2026-04-16 14:23:45 | bootstrap | ok | phase_state_mapping | ideate=Backlog design=Todo implement=In Progress review=In Review docs=In Progress done=Done | 7 states mapped
+2026-04-16 14:23:45 | bootstrap | ok | progress_md_write | section=Linear | current_issue_id=null state_map=7 label_map=16 user_map=1
+2026-04-16 14:23:45 | bootstrap | ok | cache_write | linear-fields.json | bootstrap_timestamp=2026-04-16T14:23:45.000Z label_by_name=16 state_by_name=7
+2026-04-16 05:00:36 | create_issue | ok | save_issue | title=[Feat] Linear 플로우 연동 테스트 이슈 team=CDS state=8788795b-9444-464d-93b7-5e3eac801ad2 | CDS-5 https://linear.app/wqeqw/issue/CDS-5 labels=[phase/ideate,type/feat,priority/high] priority=2 estimate=2
+2026-04-16 05:04:09 | update_phase | ok | save_issue | id=CDS-5 state=2d063689-30ea-455a-b912-beca536adb08 labels=phase/design | transition ideate→design done
+2026-04-16 05:04:41 | update_phase | ok | save_issue | id=CDS-5 state=196cb31a-91c0-43c2-8781-3f19b031dec7 labels=phase/implement | transition design→implement done
+2026-04-16 05:06:25 | close_issue | ok | save_comment | issueId=CDS-5 | comment_id=b6c10ec9-778c-4f5f-9c39-0fcec039063d final_comment_created
+2026-04-16 05:06:29 | close_issue | ok | save_issue | id=CDS-5 state=8dd03e10-82b8-4e6b-a16f-1cc209457eb6 labels=[type/feat,priority/high] | Done state transition, phase/implement removed
+2026-04-16 14:24:50 | sync_state | ok | get_issue | id=CDS-6 includeRelations=true | 5 drifts detected: state, priority, labels (phase, priority)
+2026-04-16 05:16:42 | pull | ok | get_issue | id=CDS-6 includeRelations=true | title="[Feat] Pull 테스트용 이슈" state=In Progress priority=1
+2026-04-16 05:16:42 | pull | ok | list_comments | issueId=CDS-6 orderBy=updatedAt | count=1 last_comment=팀원 코멘트: 이 이슈의 우선순위를 Urgent로 올렸습니다.
+2026-04-16 05:16:43 | pull | ok | update_progress_md | last_sync_at=2026-04-16T05:16:42.000Z cached_priority=1 cached_labels=[type/feat,priority/critical,phase/implement] cached_comment_count=1 | 4 fields updated
