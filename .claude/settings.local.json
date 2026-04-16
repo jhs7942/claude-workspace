@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -l \"_is_global_claude_cwd\" ~/.claude/hooks/*.py)",
+      "Read(//Users/jeonghyeonseung/**)",
+      "Bash(python3 *)",
+      "Bash(cp ~/claude-workspace/code/memory-save-patched.py ~/.claude/hooks/memory-save.py)",
+      "Bash(cp ~/claude-workspace/code/session-load-patched.py ~/.claude/hooks/session-load.py)",
+      "Bash(mkdir -p /Users/jeonghyeonseung/claude-workspace/linear-test/.claude/plans)",
+      "Bash(mkdir -p /Users/jeonghyeonseung/claude-workspace/linear-test/.claude/cache)",
+      "Bash(mkdir -p /Users/jeonghyeonseung/claude-workspace/linear-test/.claude/logs/linear-sync)",
+      "Bash(mkdir -p /Users/jeonghyeonseung/claude-workspace/linear-test/.claude/config)",
+      "Bash(xargs -I {} touch /Users/jeonghyeonseung/claude-workspace/linear-test/.claude/logs/linear-sync/{}.log)"
+    ]
+  }
+}
